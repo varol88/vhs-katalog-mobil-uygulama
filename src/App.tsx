@@ -21,7 +21,20 @@ import { SavedListView } from './components/SavedListView';
 import { AboutView } from './components/AboutView';
 import { ProductDetailView } from './components/ProductDetailView';
 
-const catalog = rawCatalog as unknown as CatalogData;
+const rawCatalogTyped = rawCatalog as unknown as CatalogData;
+const catalog: CatalogData = {
+  ...rawCatalogTyped,
+  products: rawCatalogTyped.products.map((p) => ({
+    ...p,
+    image: p.image.replace(/^\//, './'),
+    thumb: p.thumb.replace(/^\//, './'),
+  })),
+  pages: rawCatalogTyped.pages.map((pg) => ({
+    ...pg,
+    image: pg.image.replace(/^\//, './'),
+    thumb: pg.thumb.replace(/^\//, './'),
+  })),
+};
 
 const FEATURED_PAGES = [16, 47, 64, 72, 85, 109, 117];
 
