@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VHS Katalog</string>
+    <string name="title_activity_main">VHS Katalog</string>
+    <string name="package_name">com.vhs.katalog</string>
+    <string name="custom_url_scheme">com.vhs.katalog</string>
+</resources>

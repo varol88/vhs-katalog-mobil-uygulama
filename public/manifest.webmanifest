@@ -1,0 +1,19 @@
+{
+  "name": "VHS Ürün Kataloğu | Part of Yale",
+  "short_name": "VHS Katalog",
+  "description": "VHS (Part of Yale) Pencere ve Kapı Donanımları Dijital Mobil Ürün Kataloğu",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14171F",
+  "theme_color": "#14171F",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

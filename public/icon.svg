@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#14171F"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="none" stroke="#FFD100" stroke-width="14" stroke-opacity="0.25"/>
+  <rect x="64" y="132" width="384" height="168" rx="28" fill="#FFD100"/>
+  <text x="256" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="112" letter-spacing="4" fill="#14171F">VHS</text>
+  <text x="256" y="366" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="38" letter-spacing="6" fill="#FFFFFF">PART OF YALE</text>
+  <text x="256" y="418" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="24" letter-spacing="3" fill="#94A3B8">ÜRÜN KATALOĞU</text>
+</svg>

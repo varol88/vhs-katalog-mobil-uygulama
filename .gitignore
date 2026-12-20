@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Android local build caches & generated APK
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+
+# iOS local build outputs
+ios/App/build/
+ios/App/Payload/
+ios/App/CapApp-SPM/symlinks/
+*.ipa
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
